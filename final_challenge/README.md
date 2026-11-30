@@ -69,10 +69,13 @@ python download_targets.py --zone NL --start 2026-10-01 --end 2026-11-29 --sourc
 
 ### ENTSO-E token (free)
 
-1. Register at <https://transparency.entsoe.eu> (top right, "Login" → "Register").
-2. Email `transparency@entsoe.eu` with the subject **"Restful API access"** and
-   the email address of your account in the body. The token usually arrives within a few days.
-3. Once enabled, generate the token under "My Account Settings" → "Web API Security Token".
+From [ENTSO-E's guide](https://transparencyplatform.zendesk.com/hc/en-us/articles/12845911031188-How-to-get-security-token):
+
+1. On <https://transparency.entsoe.eu> click "Sign In", then "Register", and
+   confirm your account through the link sent by email.
+2. Email `transparency@entsoe.eu` with **"RESTful API access"** in the subject line
+   and your registered email address in the body. Access is granted within 3 working days.
+3. After the confirmation email, log in, open "My Account" and generate a security token.
 4. `export ENTSOE_TOKEN=<token>` (or pass `--token`). **Never commit it.**
 
 Ask for the token early: you can work with Energy-Charts data while you wait.
