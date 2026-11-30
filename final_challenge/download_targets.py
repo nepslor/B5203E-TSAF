@@ -202,26 +202,42 @@ def _ec_series(unix_seconds, values) -> pd.Series:
     return s
 
 
-def energycharts_target(target: str, zone: dict, t0, t1, freq: str) -> dict[str, pd.Series]:
-    names = {"price": ["price"], "load": ["Load"], "wind": ["Wind onshore", "Wind offshore"], "solar": ["Solar"]}[target]
-    cols = {"Load": "load", "Wind onshore": "wind_onshore", "Wind offshore": "wind_offshore", "Solar": "solar", "price": "price"}
-    if target != "price" and not zone["ec_country"]:
-        print(f"  Energy-Charts has no {target} for {zone['name']}; use --source entsoe", file=sys.stderr)
-        return {}
-    parts: dict[str, list[pd.Series]] = {n: [] for n in names}
-    for a, b in month_chunks(t0, t1):
-        rng = {"start": a.isoformat(), "end": (b - pd.Timedelta(minutes=1)).isoformat()}
-        if target == "price":
+EC_POWER_NAMES = {"load": ["Load"], "wind": ["Wind onshore", "Wind offshore"], "solar": ["Solar"]}
+EC_COLUMNS = {"Load": "load", "Wind onshore": "wind_onshore", "Wind offshore": "wind_offshore", "Solar": "solar"}
+
+
+def energycharts_targets(targets: list[str], zone: dict, t0, t1, freq: str) -> dict[str, pd.Series]:
+    """Prices from /price; load, wind and solar from a single /public_power call per month."""
+    out: dict[str, pd.Series] = {}
+    chunks = month_chunks(t0, t1)
+
+    if "price" in targets:
+        parts = []
+        for a, b in chunks:
+            rng = {"start": a.isoformat(), "end": (b - pd.Timedelta(minutes=1)).isoformat()}
             j = ec_get("price", {"bzn": zone["ec_bzn"]} | rng)
             if j and j.get("price"):
-                parts["price"].append(_ec_series(j["unix_seconds"], j["price"]))
-        else:
+                parts.append(_ec_series(j["unix_seconds"], j["price"]))
+            print(f"  price          {a:%Y-%m}  {'ok' if j else 'no data'}", file=sys.stderr)
+        if parts:
+            out["price"] = to_grid(parts, freq, t0, t1)
+
+    power = [t for t in targets if t in EC_POWER_NAMES]
+    if power and not zone["ec_country"]:
+        print(f"  Energy-Charts has no {', '.join(power)} for {zone['name']}; use --source entsoe", file=sys.stderr)
+        return out
+    if power:
+        wanted = {n for t in power for n in EC_POWER_NAMES[t]}
+        parts: dict[str, list[pd.Series]] = {n: [] for n in wanted}
+        for a, b in chunks:
+            rng = {"start": a.isoformat(), "end": (b - pd.Timedelta(minutes=1)).isoformat()}
             j = ec_get("public_power", {"country": zone["ec_country"]} | rng)
             for pt in (j or {}).get("production_types", []):
                 if pt["name"] in parts:
                     parts[pt["name"]].append(_ec_series(j["unix_seconds"], pt["data"]))
-        print(f"  {target:14s} {a:%Y-%m}  {'ok' if j else 'no data'}", file=sys.stderr)
-    return {cols[n]: to_grid(p, freq, t0, t1) for n, p in parts.items() if p}
+            print(f"  {'+'.join(power):14s} {a:%Y-%m}  {'ok' if j else 'no data'}", file=sys.stderr)
+        out |= {EC_COLUMNS[n]: to_grid(p, freq, t0, t1) for n, p in parts.items() if p}
+    return out
 
 
 # --------------------------------------------------------------------------- #
@@ -248,17 +264,15 @@ def main(argv=None):
     t0, t1 = utc_range(args.start, args.end, zone["timezone"])
     print(f"{zone['name']}: {t0} -> {t1} (UTC) from {args.source}", file=sys.stderr)
     cols: dict[str, pd.Series] = {}
-    for target in targets:
-        if args.source == "entsoe":
-            got = entsoe_target(target, zone, t0, t1, args.token, args.freq)
-        else:
-            got = energycharts_target(target, zone, t0, t1, args.freq)
-        cols |= got
-        if target == "wind" and got:
-            # total wind; a zone without offshore wind simply has no offshore column
-            parts = [got[c] for c in ("wind_onshore", "wind_offshore") if c in got]
-            total = pd.concat(parts, axis=1)
-            cols["wind"] = total.sum(axis=1, min_count=len(parts))
+    if args.source == "entsoe":
+        for target in targets:
+            cols |= entsoe_target(target, zone, t0, t1, args.token, args.freq)
+    else:
+        cols = energycharts_targets(targets, zone, t0, t1, args.freq)
+    parts = [cols[c] for c in ("wind_onshore", "wind_offshore") if c in cols]
+    if parts:
+        # total wind; a zone without offshore wind simply has no offshore column
+        cols["wind"] = pd.concat(parts, axis=1).sum(axis=1, min_count=len(parts))
 
     if not cols:
         raise SystemExit("Nothing downloaded.")
