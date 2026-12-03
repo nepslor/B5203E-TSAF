@@ -1,0 +1,178 @@
+model,model_type,model_dtype,model_link,code_link,org,testdata_leakage,replication_code_available,n_rows,dir
+Albert,agentic,float32,None,None,"Harbin Institute of Technology, Shenzhen",No,No,97,Albert
+Auto_Arima,statistical,float32,,,,No,No,97,Auto_Arima
+Auto_ETS,statistical,float32,,,,No,No,97,Auto_ETS
+Auto_Theta,statistical,float32,,,,No,No,97,Auto_Theta
+CHARM,zero-shot,float32,https://huggingface.co/c3aiia3c/CHARM,https://huggingface.co/c3aiia3c/CHARM,C3 AI,No,No,97,CHARM
+CastStar,agentic,float32,https://arxiv.org/abs/2602.01776,,USTC-AGI,No,No,97,CastStar
+ChakraTS,pretrained,float32,https://huggingface.co/yhatlabs/ChakraTS,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ChakraTS.ipynb,YHat Labs,No,No,97,ChakraTS
+ChakraTS-Lab,agentic,float32,https://huggingface.co/yhatlabs/ChakraTS-Lab,,YHat Labs,No,No,97,ChakraTS-Lab
+ChakraTS-OS-10M,zero-shot,bfloat16,https://huggingface.co/yhatlabs/ChakraTS-OS-10M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ChakraTS-OS-10M.ipynb,YHat Labs,No,Yes,97,ChakraTS-OS-10M
+Chronos-2,pretrained,float32,https://huggingface.co/amazon/chronos-2,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos-2.ipynb,AWS,No,Yes,97,Chronos-2
+Chronos-2-Synth,zero-shot,float32,https://huggingface.co/autogluon/chronos-2-synth,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos-2.ipynb,AWS,No,Yes,97,Chronos-2-Synth
+Chronos_base,pretrained,float32,https://huggingface.co/amazon/chronos-t5-base,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos.ipynb,AWS AI Labs,Yes,Yes,97,Chronos_base
+Chronos_large,pretrained,float32,https://huggingface.co/amazon/chronos-t5-large,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos.ipynb,AWS AI Labs,Yes,Yes,97,Chronos_large
+Chronos_small,pretrained,float32,https://huggingface.co/amazon/chronos-t5-small,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos.ipynb,AWS AI Labs,Yes,Yes,97,Chronos_small
+CleanTS-65M,zero-shot,float32,https://huggingface.co/EINK/CleanTS-65M,https://github.com/Taihuachen-cfair/gift-eval/blob/main/notebooks/CleanTS.ipynb,Shandong University,No,Yes,97,CleanTS-65M
+Cobra-Agent,agentic,float32,https://huggingface.co/dalpha-ai/Cobra-Agent,,Dalpha AI,No,No,97,Cobra-Agent
+Credence,agentic,float32,https://app.credence.continualist.ai,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/Credence.ipynb,ContinualIST,No,Yes,97,Credence
+Crossformer,deep-learning,float32,,,Shanghai Jiao Tong University,No,No,97,Crossformer
+DLinear,deep-learning,float32,,,The Chinese University of Hong Kong,No,No,97,DLinear
+DLinear-t,deep-learning,float32,,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/dlinear_t.ipynb,Big Data CBNU,No,Yes,97,DLinear-t
+DeOSAlphaTimeGPTPredictor-2025,zero-shot,float32,https://huggingface.co/vencortexio/DeOSAlphaTimeGPTPredictor-2025,,vencortex®,No,No,97,DeOSAlphaTimeGPTPredictor-2025
+DeepAR,deep-learning,float32,,,Amazon Research,No,No,97,DeepAR
+EFG-base,zero-shot,float32,,,LAIR,No,No,97,EFG-base
+EXAONE-Forecast,zero-shot,float32,,,LG AI Research,No,No,97,EXAONE-Forecast
+EXAONE-Forecast-Agent,agentic,float32,,,LG AI Research,No,No,97,EXAONE-Forecast-Agent
+EndForecast,agentic,float32,,,,No,No,97,EndForecast
+FFM,deep-learning,mixed-precision (float16/float32),TBD,TBD,IBM Research,No,No,97,FFM
+FLAIR,statistical,float64,https://github.com/TakatoHonda/FLAIR,https://github.com/TakatoHonda/FLAIR/blob/main/examples/gift_eval_reproduction.py,Mellon Inc.,No,Yes,97,FLAIR
+Falcon-2.0,pretrained,float32,https://github.com/ant-intl/Falcon-TST,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/falcon-2.ipynb,ant-intl,No,Yes,97,Falcon-2.0
+Falcon-Agent,agentic,float32,,,ant-intl,No,No,97,Falcon-Agent
+Falcon-X,pretrained,float32,https://github.com/ant-intl/Falcon-TST/tree/main/falconx,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/falconx.ipynb,ant-intl,No,Yes,97,Falcon-X
+FastCastrage,agentic,float32,,,sme,No,No,97,FastCastrage
+FlowState-9.1M,zero-shot,float32,https://huggingface.co/ibm-research/flowstate,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/flowstate.ipynb,IBM Research,No,Yes,97,FlowState-9.1M
+FlowState-r1.1,zero-shot,float32,https://huggingface.co/ibm-research/flowstate,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/flowstate.ipynb,IBM TSFM,No,Yes,97,FlowState-r1.1
+ForecastMate,agentic,float32,,,Zhejiang University,No,No,97,ForecastMate
+Fracast-0,pretrained,float32,https://huggingface.co/ztxtech/fracast-0,https://github.com/ztxtech/fracast-0/blob/main/script/gift_eval/evaluate.py,ztxtech,Yes,Yes,97,Fracast-0
+Granite-FlowState-r1.1,zero-shot,float32,https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1,https://github.com/ibm-granite/granite-tsfm/blob/main/notebooks/hfdemo/flowstate_gift_eval.ipynb,IBM TSFM,No,Yes,97,Granite-FlowState-r1.1
+Granite-PatchTST-FM-r1,zero-shot,float32,https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/patchtst_fm.ipynb,IBM TSFM & Rensselaer Polytechnic Institute,No,Yes,97,Granite-PatchTST-FM-r1
+Granite-PatchTST-FM-r2,zero-shot,float32,https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/patchtst_fm_r2.ipynb,IBM TSFM & Rensselaer Polytechnic Institute,No,Yes,97,Granite-PatchTST-FM-r2
+Granite-timeseries-ensemble-r1-iqr,agentic,float32,https://huggingface.co/ibm-granite/granite-timeseries-ensemble-r1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/granite-timeseries-ensemble-r1-iqr.ipynb,IBM TSFM,No,Yes,97,Granite-timeseries-ensemble-r1-iqr
+Granite-timeseries-ensemble-r1-probabilistic,agentic,float32,https://huggingface.co/ibm-granite/granite-timeseries-ensemble-r1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/granite-timeseries-ensemble-r1-probabilistic.ipynb,IBM TSFM,No,Yes,97,Granite-timeseries-ensemble-r1-probabilistic
+HART-36M,zero-shot,float32,https://www.modelscope.cn/models/q935499957/HART-36M,https://github.com/pass-lin/HART,,No,Yes,97,HART-36M
+HCR,agentic,float32,,,Hitsz iLearn-ML,No,No,97,HCR
+IK-QuadTSFM,agentic,float32,https://github.com/IndarKarhana/ik-quadtsfm/blob/7edf3573d019fbe2133f637b532bb7b7fd8cb123/MODEL_CARD.md,https://github.com/IndarKarhana/ik-quadtsfm/tree/7edf3573d019fbe2133f637b532bb7b7fd8cb123,Independent Research,No,Yes,97,IK-QuadTSFM
+Kairos_10m,zero-shot,float32,https://huggingface.co/mldi-lab/Kairos_10m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/kairos.ipynb,ShanghaiTech University,No,Yes,97,Kairos_10m
+Kairos_23m,zero-shot,float32,https://huggingface.co/mldi-lab/Kairos_23m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/kairos.ipynb,ShanghaiTech University,No,Yes,97,Kairos_23m
+Kairos_50m,zero-shot,float32,https://huggingface.co/mldi-lab/Kairos_50m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/kairos.ipynb,ShanghaiTech University,No,Yes,97,Kairos_50m
+LS-Agent,agentic,float32,,,LongShine AI Research,No,No,97,LS-Agent
+LS-MoE,agentic,float32,,,LongShine AI Research,No,No,97,LS-MoE
+Lag-Llama,pretrained,float32,https://huggingface.co/time-series-foundation-models/Lag-Llama,,Morgan Stanley & Service Now,Yes,No,97,Lag-Llama
+Lingjiang,zero-shot,bf16,,,Alibaba Cloud,No,No,97,Lingjiang
+Lingjiang2.0,zero-shot,float32,,,Alibaba Cloud,No,No,97,Lingjiang2.0
+LiteSpecFormer,zero-shot,float32,https://huggingface.co/FlowVortex/LiteSpecFormer-1.0-36M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/litespecformer.ipynb,FlowVortex (Xidian University),No,Yes,97,LiteSpecFormer
+LongSeer-v1.0,zero-shot,float32,,,LongShine AI Research,No,No,97,LongSeer-v1.0
+Metamorph1.0,pretrained,bfloat16,,,SRI International,No,No,97,Metamorph1.0
+Metamorph1.0-4.5M,pretrained,bfloat16,,,SRI International,No,No,97,Metamorph1.0-4.5M
+Migas-1.0,pretrained,float32,To your HF model link,,Synthefy,No,No,97,Migas-1.0
+Mobius-0.5,zero-shot,float32,,,Central South University,No,No,97,Mobius-0.5
+Moirai2,pretrained,float32,https://huggingface.co/Salesforce/moirai-2.0-R-small,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/moirai2.ipynb,Salesforce AI Research,No,Yes,97,Moirai2
+MoiraiAgent,agentic,bf16,https://huggingface.co/Salesforce/moirai-agent,https://github.com/SalesforceAIResearch/uni2ts/tree/main/project/moirai-agent/gift_eval,Salesforce AI Research,No,Yes,97,MoiraiAgent
+MoiraiAgent-leaking,agentic,bf16,https://huggingface.co/Salesforce/moirai-agent,https://github.com/SalesforceAIResearch/uni2ts/tree/main/project/moirai-agent/gift_eval,Salesforce AI Research,Yes,Yes,97,MoiraiAgent-leaking
+Moirai_base,zero-shot,float32,https://huggingface.co/Salesforce/moirai-1.1-R-base,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/moirai.ipynb,Salesforce AI Research,No,Yes,97,Moirai_base
+Moirai_large,zero-shot,float32,https://huggingface.co/Salesforce/moirai-1.1-R-large,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/moirai.ipynb,Salesforce AI Research,No,Yes,97,Moirai_large
+Moirai_small,zero-shot,float32,https://huggingface.co/Salesforce/moirai-1.1-R-large,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/moirai.ipynb,Salesforce AI Research,No,Yes,97,Moirai_small
+Morpheus-2.0,pretrained,bfloat16,,,JP Morgan Chase,No,No,97,Morpheus-2.0
+N-BEATS,deep-learning,float32,,,ServiceNow,No,No,97,N-BEATS
+Naive,statistical,float32,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/naive.ipynb,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/naive.ipynb,,No,Yes,97,Naive
+Nring-Sampled-0.121pctPerEpoch-30epoch,deep-learning,float32,,,Say Hello 2 Reviewer qGbp,No,No,97,Nring-Sampled-0.121pctPerEpoch-30epoch
+OpenTSLM-TeeMoE,agentic,bfloat16,https://huggingface.co/OpenTSLM/TeeMoE,https://github.com/OpenTSLM/OpenTSLM-TeeMoE#gift-eval,OpenTSLM,No,Yes,97,OpenTSLM-TeeMoE
+PCFM,pretrained,float32,https://huggingface.co/software-competence-center-hagenberg/PCFM,https://github.com/software-competence-center-hagenberg/PCFM/blob/main/gifteval.ipynb,Software Competence Center Hagenberg,No,Yes,97,PCFM
+PDM-Femto,zero-shot,,https://www.flashmind.com/models/pdm#pdm-femto,,Flashmind UAE,No,Yes,97,PDM-Femto
+PDM-Nano,zero-shot,,https://www.flashmind.com/models/pdm#pdm-nano,,Flashmind UAE,No,Yes,97,PDM-Nano
+PDM-Pico,zero-shot,,https://www.flashmind.com/models/pdm#pdm-pico,,Flashmind UAE,No,Yes,97,PDM-Pico
+PERSONA-AI-T4,agentic,float32,,,PERSONA AI,No,No,97,PERSONA-AI-T4
+PatchFM,zero-shot,float32,https://huggingface.co/vilhess/PatchFM,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/patchfm.ipynb,LITIS,No,Yes,97,PatchFM
+PatchTST,deep-learning,float32,,,Princeton University,No,No,97,PatchTST
+PatchTST-FM-r1,zero-shot,float32,https://huggingface.co/ibm-research/patchtst-fm-r1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/patchtst_fm.ipynb,IBM TSFM & Rensselaer Polytechnic Institute,No,Yes,97,PatchTST-FM-r1
+Prism,agentic,bfloat16,https://huggingface.co/birlaailabs/Prism,,Birla AI Labs,No,No,97,Prism
+QiYao-M,pretrained,float32,https://huggingface.co/DecisionIntelligence/QiYao-M,,"ECNU & Huawei Technologies Co., Ltd.",No,No,97,QiYao-M
+RAES-Conductance-Ensemble,agentic,float32,https://github.com/AriGoldbach/raes-gift-eval,https://github.com/AriGoldbach/raes-gift-eval,California State University Northridge,Yes,Yes,97,RAES-Conductance-Ensemble
+RAES-Conductance-Ensemble-V,agentic,float32,https://github.com/AriGoldbach/raes-conductance-v,https://github.com/AriGoldbach/raes-conductance-v,SETI,No,Yes,97,RAES-Conductance-Ensemble-V
+RacineCast-1,agentic,float32,https://huggingface.co/racineai/RacineCast-1,https://huggingface.co/racineai/RacineCast-1,Racine.ai,No,Yes,97,RacineCast-1
+RacineCast-1-NC,agentic,float32,https://huggingface.co/racineai/RacineCast-1-NC,https://huggingface.co/racineai/RacineCast-1-NC,Racine.ai,No,Yes,97,RacineCast-1-NC
+RegLab-AH-1,agentic,float32,,,RegLab,No,No,97,RegLab-AH-1
+RegLab-AH-2,agentic,float32,,,RegLab,No,No,97,RegLab-AH-2
+Reverso,zero-shot,bfloat16,,,MIT,No,No,97,Reverso
+Reverso-Nano,zero-shot,bfloat16,,,MIT,No,No,97,Reverso-Nano
+Reverso-Small,zero-shot,bfloat16,https://huggingface.co/shinfxh/reverso/tree/main/checkpoints/reverso_small,https://github.com/shinfxh/reverso/blob/main/example/eval_gift.py,MIT,No,Yes,97,Reverso-Small
+STRIDE (+Chronos-2),pretrained,float32,https://arxiv.org/abs/2605.08625v1,,Google Cloud AI Research,No,No,97,STRIDE (+Chronos-2)
+STRIDE (+Timer-S1),pretrained,float32,https://arxiv.org/abs/2605.08625v1,,Google Cloud AI Research,No,No,97,STRIDE (+Timer-S1)
+STRIDE w/ Synapse,agentic,float32,https://arxiv.org/pdf/2605.08625,,Google Cloud AI Research,No,No,97,STRIDE_w_Synapse
+Samay,agentic,float32,,,Kairosity,No,No,97,Samay
+Seasonal_Naive,statistical,float32,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/naive.ipynb,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/naive.ipynb,,No,Yes,97,Seasonal_Naive
+Simons-178M,zero-shot,bfloat16,https://huggingface.co/abel-lab/Simons-178M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/simons.ipynb,Abel AI Lab,No,Yes,97,Simons-178M
+Simons-25M,zero-shot,bfloat16,https://huggingface.co/abel-lab/Simons-25M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/simons.ipynb,Abel AI Lab,No,Yes,97,Simons-25M
+Simons-297M,zero-shot,bfloat16,https://huggingface.co/abel-lab/Simons-297M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/simons.ipynb,Abel AI Lab,No,Yes,97,Simons-297M
+Simons-60M,zero-shot,bfloat16,https://huggingface.co/abel-lab/Simons-60M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/simons.ipynb,Abel AI Lab,No,Yes,97,Simons-60M
+Super-Linear,pretrained,float32,https://huggingface.co/SequentialLearning/SuperLinear,https://github.com/azencot-group/SuperLinear/blob/main/gift-eval/notebooks/super_linear.ipynb,Ben-Gurion University of the Negev,Yes,Yes,97,Super-Linear
+Synapse,agentic,float32,https://arxiv.org/abs/2511.05460,,Google Cloud AI Research,No,No,97,Synapse
+TEMPO_ENSEMBLE,fine-tuned,float32,https://huggingface.co/Melady/TEMPO,,Melady Lab @ USC,Yes,No,97,TEMPO_ENSEMBLE
+TFT,deep-learning,float32,,,Google Research,No,No,97,TFT
+TIDE,deep-learning,float32,,,Google Research,No,No,97,TIDE
+TIMEHEDGE,agentic,float32,,,Neurogica Inc.,No,No,97,TIMEHEDGE
+TS-Evolve-v1,agentic,float32,None,None,zyx research,No,No,97,TS-Evolve-v1
+TSOrchestra,agentic,float32,https://github.com/DC-research/TSorchestra,https://github.com/DC-research/TSorchestra/blob/main/cli/eval.sh,Melady Lab @ USC,No,No,97,TSOrchestra
+TSOrchestra-test,fine-tuned,float32,https://huggingface.co/Melady/TEMPO,,Melady Lab @ USC,Yes,No,97,TSOrchestra-test
+TSRouter,agentic,float32,,,Hitsz-iLearn,No,No,97,TSRouter
+TTM-R1-Pretrained,pretrained,float32,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ttm.ipynb,IBM Research,Yes,Yes,97,TTM-R1-Pretrained
+TTM-R2-Finetuned,fine-tuned,float32,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ttm.ipynb,IBM Research,Yes,Yes,97,TTM-R2-Finetuned
+TTM-R2-Pretrained,pretrained,float32,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ttm.ipynb,IBM Research,Yes,Yes,97,TTM-R2-Pretrained
+TTM-R3-FT,fine-tuned,float32,https://huggingface.co/ibm-research/ttm-r3,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ttm_r3.ipynb,IBM TSFM,No,Yes,97,TTM-R3-FT
+TTM-R3-PT,pretrained,float32,https://huggingface.co/ibm-research/ttm-r3,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/ttm_r3.ipynb,IBM TSFM,No,Yes,97,TTM-R3-PT
+TW3Cast,agentic,float32,https://github.com/TW3-Partners-OS/TW3-Cast,https://github.com/TW3-Partners-OS/TW3-Cast,TW3 Partners,No,Yes,97,TW3Cast
+TabPFN-TS,zero-shot,float32,https://github.com/liam-sbhoo/tabpfn-time-series/tree/main,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/tabpfn_ts.ipynb,PriorLabs,No,Yes,97,TabPFN-TS
+Tabby,fine-tuned,bfloat16,https://huggingface.co/paris-noah/Tabby,https://github.com/huawei-noah/trustworthyAI/tree/master/TabbyTSFM/benchmarks/forecasting/gift_eval,Huawei Noah's Ark Lab,No,Yes,97,Tabby
+Tabby-Pretrain,pretrained,bfloat16,https://huggingface.co/paris-noah/Tabby-Pretrain,https://github.com/huawei-noah/trustworthyAI/tree/master/TabbyTSFM/benchmarks/forecasting/gift_eval,Huawei Noah's Ark Lab,No,Yes,97,Tabby-Pretrain
+Taichu-TimeSeries-Agent,agentic,bfloat16,None,None,zidongtaichu,No,No,97,Taichu-TimeSeries-Agent
+Taichu-TimeSeries-Agent-v2,agentic,bfloat16,None,None,zidongtaichu,No,No,97,Taichu-TimeSeries-Agent-v2
+TempoPFN,zero-shot,bfloat16,https://github.com/automl/TempoPFN,https://github.com/automl/TempoPFN/blob/main/examples/gift_eval/gift_eval_submission.ipynb,University of Freiburg,No,Yes,97,TempoPFN
+TiRex,zero-shot,float32,https://huggingface.co/NX-AI/TiRex-1.1-gifteval,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/tirex.ipynb,NXAI,No,Yes,97,TiRex
+TiRex-2-Pretrained,pretrained,float32,https://huggingface.co/NX-AI/TiRex-2-gifteval-pretrain,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/tirex-2.ipynb,NXAI,No,Yes,97,TiRex-2-Pretrained
+TiRex-2-Zeroshot,zero-shot,float32,https://huggingface.co/NX-AI/TiRex-2-gifteval-zs,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/tirex-2.ipynb,NXAI,No,Yes,97,TiRex-2-Zeroshot
+TimeCopilot,agentic,float32,https://github.com/AzulGarza/TimeCopilot,https://github.com/AzulGarza/timecopilot/tree/main/experiments/gift-eval,,No,Yes,97,TimeCopilot
+TimeH2O-v1,zero-shot,float32,https://huggingface.co/h2oai/timeh2o-v1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timeh2o.ipynb,H2O.ai,No,Yes,97,TimeH2O-v1
+TimeH2O-v1-tiny,zero-shot,float32,https://huggingface.co/h2oai/timeh2o-v1-tiny,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timeh2o.ipynb,H2O.ai,No,Yes,97,TimeH2O-v1-tiny
+TimeRouter,agentic,float32,https://huggingface.co/nkh/timerouter-v1,https://github.com/UConn-DSIS/TimeRouter,UConn & Morgan Stanley,No,Yes,97,TimeRouter
+TimeSSM-10M,zero-shot,float32,https://huggingface.co/IUseAMouse/timessm-10m,https://github.com/IUseAMouse/TimeSSM,Yvann Vincent,No,Yes,97,TimeSSM-10M
+TimeSSM-2.5M,zero-shot,float32,https://huggingface.co/IUseAMouse/timessm-2.5m,https://github.com/IUseAMouse/TimeSSM,Yvann Vincent,No,Yes,97,TimeSSM-2.5M
+TimeTron-v2-33M,pretrained,float32,https://huggingface.co/CorteriIntelligence/TimeTron-v2-33M,,Corteri Intelligence,Yes,No,97,TimeTron-v2-33M
+Timer-S1,pretrained,bf16,https://huggingface.co/bytedance-research/Timer-S1,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timer-s1.ipynb,Tsinghua & ByteDance,No,Yes,97,Timer-S1
+TimesFM,pretrained,float32,https://huggingface.co/google/timesfm-1.0-200m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timesfm.ipynb,Google Research,Yes,Yes,97,TimesFM
+TimesFM-2.5,zero-shot,float32,https://huggingface.co/google/timesfm-2.5-200m-pytorch,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timesfm2p5.ipynb,Google Research,No,Yes,97,TimesFM-2.5
+TimesFM-3,zero-shot,float32,https://huggingface.co/google/timesfm-3.0-pytorch,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timesfm3.ipynb,Google Research,No,Yes,97,TimesFM-3
+Timestral-123M,zero-shot,float32,https://huggingface.co/mistralai/Timestral-123M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timestral.ipynb,Mistral AI,No,Yes,97,Timestral-123M
+Timestral-209M,zero-shot,float32,https://huggingface.co/mistralai/Timestral-209M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timestral.ipynb,Mistral AI,No,Yes,97,Timestral-209M
+Timestral-28M,zero-shot,float32,https://huggingface.co/mistralai/Timestral-28M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timestral.ipynb,Mistral AI,No,Yes,97,Timestral-28M
+Timestral-5M,zero-shot,float32,https://huggingface.co/mistralai/Timestral-5M,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timestral.ipynb,Mistral AI,No,Yes,97,Timestral-5M
+TinyCast,zero-shot,bfloat16,https://huggingface.co/raws-labs/tinycast,https://github.com/raws-labs/tinycast/blob/main/tinycast/eval.py,RAWS Labs,No,Yes,97,TinyCast
+Toto-2.0-1B,pretrained,float32,https://huggingface.co/Datadog/Toto-2.0-1B,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0.ipynb,Datadog,No,Yes,97,Toto-2.0-1B
+Toto-2.0-2.5B,pretrained,float32,https://huggingface.co/Datadog/Toto-2.0-2.5B,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0.ipynb,Datadog,No,Yes,97,Toto-2.0-2.5B
+Toto-2.0-2.5B-FT,fine-tuned,float32,https://huggingface.co/Datadog/Toto-2.0-2.5B-FT,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0.ipynb,Datadog,No,Yes,97,Toto-2.0-2.5B-FT
+Toto-2.0-22m,pretrained,float32,https://huggingface.co/Datadog/Toto-2.0-22m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0.ipynb,Datadog,No,Yes,97,Toto-2.0-22m
+Toto-2.0-313m,pretrained,float32,https://huggingface.co/Datadog/Toto-2.0-313m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0.ipynb,Datadog,No,Yes,97,Toto-2.0-313m
+Toto-2.0-4m,pretrained,float32,https://huggingface.co/Datadog/Toto-2.0-4m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0.ipynb,Datadog,No,Yes,97,Toto-2.0-4m
+Toto-2.0-FnF,agentic,float32,https://huggingface.co/Datadog/Toto-2.0-Family-and-Friends,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto_2_0_fnf.ipynb,Datadog,No,Yes,97,Toto-2.0-FnF
+Toto_Open_Base_1.0,zero-shot,float32,https://huggingface.co/Datadog/Toto-Open-Base-1.0,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/toto.ipynb,Datadog,No,Yes,97,Toto_Open_Base_1.0
+TurkForecast-FM-Chronos2-LoRA-v1,fine-tuned,bfloat16,https://huggingface.co/Verm1ion/turkforecast-fm-chronos2-lora-v1,https://github.com/Verm1lion/turkforecast-fm-chronos2-lora-v1,TurkForecast (Mert Karatay),No,Yes,97,TurkForecast-FM-Chronos2-LoRA-v1
+VISIT-1.0,pretrained,float32,,,,No,No,97,VISIT-1.0
+VISIT-2.0,pretrained,float32,,,,No,No,97,VISIT-2.0
+ValBestSingle-cmtt,agentic,float32,N/A,N/A,N/A,No,No,97,ValBestSingle-cmtt
+VisionTS,zero-shot,float32,https://github.com/Keytoyze/VisionTS,,Zhejiang University,No,No,97,VisionTS
+Xihe-max,zero-shot,float32,To your HF model link,,Ant,No,No,97,Xihe-max
+Xihe-ultra,zero-shot,float32,To your HF model link,,Ant,No,No,97,Xihe-ultra
+YingLong_110m,zero-shot,bf16,https://huggingface.co/qcw2333/YingLong_110m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/yinglong.ipynb,Alibaba,No,Yes,97,YingLong_110m
+YingLong_300m,zero-shot,bf16,https://huggingface.co/qcw2333/YingLong_300m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/yinglong.ipynb,Alibaba,No,Yes,97,YingLong_300m
+YingLong_50m,zero-shot,bf16,https://huggingface.co/qcw2333/YingLong_50m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/yinglong.ipynb,Alibaba,No,Yes,97,YingLong_50m
+YingLong_6m,zero-shot,bf16,https://huggingface.co/qcw2333/YingLong_6m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/yinglong.ipynb,Alibaba,No,Yes,97,YingLong_6m
+Yug,pretrained,float32,https://huggingface.co/birlaailabs/yug,https://github.com/birla-ai-labs/yug,Birla AI Labs,No,Yes,97,Yug
+Zeus,pretrained,float32,https://huggingface.co/GestaltCog/zeus,https://github.com/GestaltCogTeam/Zeus,GestaltCog Lab @ ICT,No,Yes,97,Zeus
+ZooCast-Top1,agentic,float32,,https://anonymous.4open.science/r/ZooCast-ICML-CD31/,,No,No,97,ZooCast-Top1
+agent-brie-v1,agentic,float32,,,SolvedBy.AI,No,No,97,agent-brie-v1
+chronos_bolt_base,pretrained,float32,https://huggingface.co/amazon/chronos-bolt-base,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos.ipynb,AWS AI Labs,Yes,Yes,97,chronos_bolt_base
+chronos_bolt_small,pretrained,float32,https://huggingface.co/amazon/chronos-bolt-small,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/chronos.ipynb,AWS AI Labs,Yes,Yes,97,chronos_bolt_small
+goia-forecast-nano-v0,zero-shot,float32,https://huggingface.co/gredio/goia-forecast-nano-v0,https://github.com/gredio/goia-forecast,Gredio,No,Yes,97,goia-forecast-nano-v0
+iAmTime,pretrained,float32,https://huggingface.co/anishsaha/iAmTime-base-forecast,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/iamtime.ipynb,Walmart Labs,No,Yes,97,iAmTime
+iTransformer,deep-learning,float32,,,Tsinghua University,No,Yes,97,iTransformer
+limix_moe,agentic,float32,,,,No,No,97,limix_moe
+metis-autocast,agentic,mixed,https://metiscast.com/agent,,Metis,No,No,97,metis-autocast
+recursive-moirai-2,pretrained,float32,https://huggingface.co/emiliocantuc/recursive-moirai-2,https://github.com/ecntu/recursive-tsfm/tree/ceb9e54fdaead0c0f4ef92a4eb6d9eb86782e18e,Emilio Cantu,No,Yes,97,recursive-moirai-2
+sundial_base_128m,zero-shot,float32,https://huggingface.co/thuml/sundial-base-128m,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/sundial.ipynb,Tsinghua University,No,Yes,97,sundial_base_128m
+t0-alpha,pretrained,float32,https://huggingface.co/theforecastingcompany/t0-alpha,https://github.com/theforecastingcompany/tfc-t0/blob/main/notebooks/t0-alpha.ipynb,The Forecasting Company,No,Yes,97,t0-alpha
+t0-beta,pretrained,float32,https://huggingface.co/theforecastingcompany/t0-beta,https://github.com/theforecastingcompany/tfc-t0/blob/main/notebooks/t0-beta.ipynb,The Forecasting Company,No,Yes,97,t0-beta
+t0-gamma,pretrained,float32,https://huggingface.co/theforecastingcompany/t0-gamma,https://github.com/theforecastingcompany/tfc-t0/blob/main/notebooks/t0-gamma.ipynb,The Forecasting Company,No,Yes,97,t0-gamma
+tabSutra_39M_v1.0,zero-shot,bfloat16,https://huggingface.co/tabsutra/tabSutra_39M_v1.0,,tabSutra,No,No,97,tabSutra_39M_v1.0
+tafsut,pretrained,float32,https://huggingface.co/Tafsut-FM/tafsut-univariate-base,,Tafsut-FM (Huawei GTS x EURECOM),No,Yes,97,tafsut
+timesfm_2_0_500m,pretrained,float32,https://huggingface.co/google/timesfm-2.0-500m-jax,https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/timesfm.ipynb,Google Research,Yes,Yes,97,timesfm_2_0_500m
+xLSTM-Mixer,deep-learning,float32,https://github.com/mauricekraus/xlstm-mixer,,AIML Lab @ TU Darmstadt,No,No,97,xLSTM-Mixer

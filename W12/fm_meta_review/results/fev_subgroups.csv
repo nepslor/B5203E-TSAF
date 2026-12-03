@@ -1,0 +1,41 @@
+tsfm,baseline,group,n,win_rate,gmean_ratio
+chronos-2,lightgbm,known covariates,30,1.0,0.6417986171648549
+chronos-2,lightgbm,no known covariates,70,0.9571428571428572,0.6783313649039908
+chronos-2,catboost,known covariates,30,1.0,0.6475827569130594
+chronos-2,catboost,no known covariates,70,0.9571428571428572,0.7011724512289504
+chronos-2,patchtst,known covariates,30,0.8666666666666667,0.686839429038211
+chronos-2,patchtst,no known covariates,70,0.9571428571428572,0.7848956990686038
+chronos-2,best_task_specific,known covariates,30,0.7333333333333333,0.83587491829671
+chronos-2,best_task_specific,no known covariates,70,0.8714285714285714,0.9073773414439948
+chronos-2,stat_ensemble,known covariates,29,1.0,0.6038996863212599
+chronos-2,stat_ensemble,no known covariates,67,0.9253731343283582,0.6928806174864072
+timesfm-3,lightgbm,known covariates,30,1.0,0.6152961803467066
+timesfm-3,lightgbm,no known covariates,70,0.9857142857142858,0.6588610335058027
+timesfm-3,catboost,known covariates,30,1.0,0.6208414697856018
+timesfm-3,catboost,no known covariates,70,0.9857142857142858,0.6810465058591093
+timesfm-3,patchtst,known covariates,30,0.8666666666666667,0.6584770766032532
+timesfm-3,patchtst,no known covariates,70,0.9857142857142858,0.7623666223303621
+timesfm-3,best_task_specific,known covariates,30,0.8,0.8013582932720362
+timesfm-3,best_task_specific,no known covariates,70,0.9142857142857143,0.8813326404981349
+timesfm-3,stat_ensemble,known covariates,29,0.9655172413793104,0.5765597733483402
+timesfm-3,stat_ensemble,no known covariates,67,0.8805970149253731,0.6733506594403718
+tirex-2,lightgbm,known covariates,30,0.9666666666666667,0.6868059400724041
+tirex-2,lightgbm,no known covariates,70,0.9857142857142858,0.6909491777852363
+tirex-2,catboost,known covariates,30,0.9666666666666667,0.6929957033891664
+tirex-2,catboost,no known covariates,70,1.0,0.7142151369203946
+tirex-2,patchtst,known covariates,30,0.9,0.7350053227338328
+tirex-2,patchtst,no known covariates,70,0.9714285714285714,0.7994957420189157
+tirex-2,best_task_specific,known covariates,30,0.7333333333333333,0.8944922031457953
+tirex-2,best_task_specific,no known covariates,70,0.8571428571428571,0.9242556963298002
+tirex-2,stat_ensemble,known covariates,29,0.9655172413793104,0.6482976672367411
+tirex-2,stat_ensemble,no known covariates,67,0.9104477611940298,0.7039620959097117
+tabpfn-ts-3,lightgbm,known covariates,30,1.0,0.6689677089111158
+tabpfn-ts-3,lightgbm,no known covariates,70,0.8714285714285714,0.7422072639996306
+tabpfn-ts-3,catboost,known covariates,30,1.0,0.6749967071231578
+tabpfn-ts-3,catboost,no known covariates,70,0.8428571428571429,0.7671992090358549
+tabpfn-ts-3,patchtst,known covariates,30,0.8666666666666667,0.7159152216052357
+tabpfn-ts-3,patchtst,no known covariates,70,0.8571428571428571,0.8588063584723655
+tabpfn-ts-3,best_task_specific,known covariates,30,0.7666666666666667,0.8712597909596067
+tabpfn-ts-3,best_task_specific,no known covariates,70,0.6,0.9928216338687595
+tabpfn-ts-3,stat_ensemble,known covariates,29,0.896551724137931,0.6226865736223147
+tabpfn-ts-3,stat_ensemble,no known covariates,67,0.7611940298507462,0.7546574262032353

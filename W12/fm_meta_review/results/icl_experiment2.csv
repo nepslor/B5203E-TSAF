@@ -1,0 +1,31 @@
+model,family,gmean_rel_mae
+Chronos-2 (zero-shot),seasonal + AR(1),1.106794709264959
+Chronos-2 (zero-shot),+ trend,1.141972126060432
+Chronos-2 (zero-shot),+ level shift,1.1652255220942824
+Chronos-2 (zero-shot),"multiplicative, growing",1.7743326108397086
+Chronos-2 (zero-shot),random-walk level,1.1718879471170187
+Chronos-2 (zero-shot),all five,1.2508658550448828
+Fixed-form local model,seasonal + AR(1),1.0449294797518163
+Fixed-form local model,+ trend,2.5878497504210123
+Fixed-form local model,+ level shift,2.5961670681038798
+Fixed-form local model,"multiplicative, growing",10.806258299536918
+Fixed-form local model,random-walk level,1.327496077896268
+Fixed-form local model,all five,2.5154370501253087
+AutoETS (selects form by AICc),seasonal + AR(1),1.3796395632123761
+AutoETS (selects form by AICc),+ trend,1.4966993983304124
+AutoETS (selects form by AICc),+ level shift,2.216454184800957
+AutoETS (selects form by AICc),"multiplicative, growing",1.835060702658865
+AutoETS (selects form by AICc),random-walk level,2.224764385948705
+AutoETS (selects form by AICc),all five,1.7959683887164932
+AutoTheta,seasonal + AR(1),1.279279581084846
+AutoTheta,+ trend,1.432196458170863
+AutoTheta,+ level shift,1.641751491044132
+AutoTheta,"multiplicative, growing",2.3525082148928633
+AutoTheta,random-walk level,1.2505531603628133
+AutoTheta,all five,1.5466133618459006
+Seasonal naive,seasonal + AR(1),1.4871078838720249
+Seasonal naive,+ trend,1.551547391924316
+Seasonal naive,+ level shift,1.5206182961515267
+Seasonal naive,"multiplicative, growing",7.37165007247597
+Seasonal naive,random-walk level,1.5583914017414804
+Seasonal naive,all five,2.094468328688355

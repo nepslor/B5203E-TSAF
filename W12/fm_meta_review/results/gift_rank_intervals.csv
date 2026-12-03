@@ -1,0 +1,16 @@
+,gmean_CRPS,rank,rank_95%_lo,rank_95%_hi
+PDM-Nano,0.433,1,1,5
+ChakraTS,0.436,2,1,5
+TimeH2O-v1,0.441,3,1,11
+PDM-Pico,0.446,4,3,9
+Timestral-209M,0.446,5,1,11
+Timestral-123M,0.448,6,3,12
+t0-gamma,0.452,7,3,22
+STRIDE (+Chronos-2),0.454,8,1,55
+Morpheus-2.0,0.455,9,2,43
+TimesFM-3,0.456,10,6,20
+Lingjiang2.0,0.457,11,7,20
+Simons-297M,0.457,12,7,19
+EXAONE-Forecast,0.46,13,8,25
+QiYao-M,0.461,14,5,29
+Simons-178M,0.461,15,9,23
