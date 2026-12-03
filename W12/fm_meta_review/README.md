@@ -2,11 +2,13 @@
 
 Code, data and figures behind the numbers in the Notion lesson
 [Foundation models](https://app.notion.com/p/isaac-sene/Foundation-models-3bbdc1779d9b81aabc4ded84efaf8c18).
-Every figure and every benchmark number in the lesson is recomputed here from:
+Every figure in the lesson, and every number it tags *Our analysis* or *Our experiment*, is recomputed here from:
 
 - the per-dataset results of GIFT-Eval and fev-bench;
 - the live scores of EnergyBench;
 - two synthetic experiments in which the optimal forecast is known.
+
+Numbers that the lesson quotes from papers carry their citation there and are not recomputed here.
 
 ## Layout
 
@@ -52,10 +54,10 @@ Re-running every script reproduced the CSVs in `results/` and the PNGs in `figur
 Where each figure appears in the lesson:
 
 - F1: Public benchmarks, zero-shot beats tuned
-- F2: P1, they win by not failing
+- F2: P1 Robustness, they win by not failing
 - F3: Live energy data
-- F4: P2 and P3, a controlled experiment
-- F5: P4, the prior, not memory or size
+- F4: P2 Short histories and P3 Unknown form, a controlled experiment
+- F5: P4 Prior, not memory, what moves accuracy
 - F6: The answer changed in 2025
 - F7: Audit the leaderboard
 
